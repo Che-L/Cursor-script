@@ -1,0 +1,26 @@
+# 构建备份，不入库
+backups/
+
+# macOS
+.DS_Store
+
+# 日志
+*.log
+
+# Python 运行产物（patches2/ 是 Python 脚本）
+__pycache__/
+*.py[cod]
+
+# 编辑器/IDE 本地配置
+.idea/
+.vscode/
+*.swp
+
+# 临时文件
+*.tmp
+*.bak
+*~
+debug/
+
+# ZCode 会话计划文件
+.zcode/
